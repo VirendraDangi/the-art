@@ -1,0 +1,1 @@
+{"version":3,"file":"email.d.ts","sourceRoot":"","sources":["../src/email.ts"],"names":[],"mappings":"AAAA,OAAO,iBAAiB,CAAA;AAGxB,UAAU,WAAW;IACjB,EAAE,EAAG,MAAM,CAAC;IACZ,OAAO,EAAE,MAAM,CAAC;IAChB,IAAI,CAAC,EAAG,MAAM,CAAC;IACf,IAAI,CAAC,EAAG,MAAM,CAAA;CACjB;AAiCD,eAAO,MAAM,SAAS,GAAU,6BAA0B,WAAW,kBAepE,CAAC"}
